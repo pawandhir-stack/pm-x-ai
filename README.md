@@ -29,7 +29,7 @@ This project is intentionally engineered with a **zero-dependency, fast, maintai
 - **Structured Data-Driven Content Engine (`data/content.json`):** Decouples editorial content (essays, YouTube video embeds, visual teardowns, and the PM Skill Evolution Matrix) from presentation logic.
 - **Multi-Format Media Support:** Built-in filtering by **Pillar**, **Format** (`Text Essay`, `YouTube / Video`, `Visual Teardown`), and **Instant Keyword Search**, plus cross-syndication badges (`YouTube`, `LinkedIn`, `Substack`, `X`).
 - **Modern Web Standards:**
-  - Semantic HTML5 with native `<dialog>` modal reader and privacy-enhanced YouTube embeds (`youtube-nocookie.com`).
+  - Semantic HTML5 with dedicated shareable post pages (`post.html?id=<slug>`) and privacy-enhanced YouTube embeds (`youtube-nocookie.com`).
   - Editorial typography (`Newsreader` serif + `Inter` sans + `JetBrains Mono` metadata) with persistent Light/Dark theme support via CSS Custom Properties.
 - **CLI Publishing Workflow (`scripts/new_post.py`):** Scaffold new articles, case studies, or YouTube interview entries in seconds via Python CLI.
 - **Automated CI/CD (`.github/workflows/deploy.yml`):** Automated deployment to GitHub Pages on every push to `main`.

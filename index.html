@@ -8,13 +8,19 @@
     name="description"
     content="Exploring the intersection of Product Management skills and AI tools: best practices, real-world case studies, visual teardowns, and guest interviews."
   />
+  <script>
+    (function () {
+      var t = localStorage.getItem("pm_ai_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles/main.css?v=2" />
+  <link rel="stylesheet" href="./styles/main.css?v=3" />
 </head>
 <body>
   <!-- Top Status / Builder Proof Bar -->
@@ -87,7 +93,11 @@
             <span>★ Featured Blueprint</span>
             <span>6 Min Read</span>
           </div>
-          <h2>The Hollow Spec Crisis: Why AI-Generated PRDs Are Hurting PM Credibility</h2>
+          <h2>
+            <a class="post-title-link" href="./post.html?id=hollow-spec-crisis-ai-prds">
+              The Hollow Spec Crisis: Why AI-Generated PRDs Are Hurting PM Credibility
+            </a>
+          </h2>
           <p>
             Generating a PRD now takes ten minutes instead of two days, but quality has dropped sharply. How to use AI to interrogate your thinking without losing your voice or engineering trust.
           </p>
@@ -101,9 +111,14 @@
               <span class="diagram-step">3. Word-by-Word Audit</span>
             </div>
           </div>
-          <button class="btn btn-outline" id="hero-featured-btn" style="width: 100%; justify-content: center;">
+          <a
+            href="./post.html?id=hollow-spec-crisis-ai-prds"
+            class="btn btn-outline"
+            id="hero-featured-btn"
+            style="width: 100%; justify-content: center;"
+          >
             Read Full Essay →
-          </button>
+          </a>
         </aside>
       </div>
     </section>
@@ -307,19 +322,6 @@
     </section>
   </main>
 
-  <!-- Native HTML5 Dialog Modal for Reading Essays & Watching Videos -->
-  <dialog class="reader-modal" id="reader-modal">
-    <div class="modal-header">
-      <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">
-        PM × AI Reader
-      </span>
-      <button class="btn btn-outline" id="close-modal-btn" style="padding: 0.3rem 0.7rem;">
-        ✕ Close
-      </button>
-    </div>
-    <div class="modal-body" id="modal-content"></div>
-  </dialog>
-
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
@@ -333,6 +335,7 @@
     </div>
   </footer>
 
-  <script src="./scripts/app.js?v=3"></script>
+  <script src="./scripts/shared.js?v=1"></script>
+  <script src="./scripts/app.js?v=4"></script>
 </body>
 </html>

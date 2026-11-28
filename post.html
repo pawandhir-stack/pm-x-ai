@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post — PM × AI</title>
+  <meta
+    name="description"
+    content="Deep-dive essay, visual teardown, or guest interview from PM × AI — Exploring how Product Management is evolving with AI."
+  />
+  <script>
+    (function () {
+      var t = localStorage.getItem("pm_ai_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles/main.css?v=3" />
+</head>
+<body>
+  <!-- Top Status / Builder Proof Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div>
+        <span class="status-dot"></span>
+        <span>OPEN-SOURCE PUBLICATION · BUILT &amp; SHIPPED WITH AI</span>
+      </div>
+      <div>
+        <span>TEXT · VISUAL TEARDOWNS · YOUTUBE · LINKEDIN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark">P×A</span>
+        <span class="brand-text">PM × AI</span>
+        <span class="brand-sub">The Evolving Craft of Product</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html#pillars">4 Pillars</a></li>
+        <li><a href="./index.html#content-feed">Essays &amp; Videos</a></li>
+        <li><a href="./index.html#decision-matrix">Build vs. RAG vs. Fine-Tune</a></li>
+        <li><a href="./index.html#skill-matrix">PM × AI Matrix</a></li>
+        <li><a href="./index.html#subscribe">Newsletter</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light/Dark Theme">
+          ☾
+        </button>
+        <a href="./index.html#subscribe" class="btn btn-primary">Subscribe</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="post-page">
+    <div class="container post-container">
+      <nav class="post-breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html#content-feed" class="post-back-link">← Back to Essays &amp; Videos</a>
+      </nav>
+
+      <article id="post-article" class="post-article" aria-live="polite">
+        <p class="post-loading">Loading entry…</p>
+      </article>
+    </div>
+
+    <section class="section post-more-section" id="post-more-section" hidden>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Continue Reading</div>
+            <h2 class="section-title">More from PM × AI</h2>
+          </div>
+          <a href="./index.html#content-feed" class="btn btn-outline">View All Entries →</a>
+        </div>
+        <div class="posts-grid" id="post-more-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>PM × AI</strong> — Exploring how Product Management is evolving with AI.
+      </div>
+      <div style="display: flex; gap: 1.25rem; font-family: var(--font-mono); font-size: 0.78rem;">
+        <a href="https://youtube.com" target="_blank" rel="noopener" style="color: inherit;">YouTube ↗</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" style="color: inherit;">LinkedIn ↗</a>
+        <a href="https://github.com/pawandhir-stack/pm-x-ai" target="_blank" rel="noopener" style="color: inherit;">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/shared.js?v=1"></script>
+  <script src="./scripts/post.js?v=1"></script>
+</body>
+</html>
